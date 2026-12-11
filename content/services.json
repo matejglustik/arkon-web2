@@ -1,0 +1,35 @@
+{
+  "eyebrow": "Naše služby",
+  "heading": "Komplexné stavebné riešenia",
+  "description": "Od projektu až po finálnu realizáciu — všetko na jednom mieste.",
+  "items": [
+    {
+      "title": "Výstavba rodinných domov",
+      "text": "Rodinné domy a komerčné stavby od základov až po finálne dokončenie.",
+      "icon": "house",
+      "shortcut": "Výstavba\nrodinných domov",
+      "image": "/assets/images/villa-lumina.webp"
+    },
+    {
+      "title": "Rekonštrukcie",
+      "text": "Modernizácia interiérov a exteriérov s rešpektom k charakteru stavby.",
+      "icon": "layers",
+      "shortcut": "Rekonštrukcie\na renovácie",
+      "image": "/assets/images/interior.webp"
+    },
+    {
+      "title": "Exteriéry a úpravy okolia",
+      "text": "Fasády, zateplenie, terasy a úpravy okolia stavieb.",
+      "icon": "wall",
+      "shortcut": "Zatepľovanie\na fasády",
+      "image": "/assets/images/ridge-house.webp"
+    },
+    {
+      "title": "Projektovanie",
+      "text": "Pomoc s prípravou, plánovaním a koordináciou stavebného projektu.",
+      "icon": "plan",
+      "shortcut": "Projektovanie\na poradenstvo",
+      "image": "/assets/images/urban-point.webp"
+    }
+  ]
+}

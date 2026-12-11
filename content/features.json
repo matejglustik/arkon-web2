@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "title": "Komplexná realizácia",
+      "text": "Od návrhu po odovzdanie",
+      "icon": "house"
+    },
+    {
+      "title": "Moderné riešenia",
+      "text": "Funkčnosť a nadčasovosť",
+      "icon": "layers"
+    },
+    {
+      "title": "Individuálny prístup",
+      "text": "Podľa potrieb projektu",
+      "icon": "plan"
+    },
+    {
+      "title": "Dôraz na kvalitu",
+      "text": "Materiály a precízny detail",
+      "icon": "wall"
+    }
+  ],
+  "heading": "Na čom nám záleží",
+  "eyebrow": "Prístup ARKON",
+  "quote": "Každý projekt začína dobrou komunikáciou. Naším cieľom je spojiť vaše predstavy s premysleným stavebným riešením."
+}
